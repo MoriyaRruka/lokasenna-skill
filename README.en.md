@@ -33,4 +33,4 @@ Copy `SKILL.en.md` (rename it to `SKILL.md` for English-only usage) into your ag
 
 ## License
 
-MIT License
+MIT-NA License / MIT No Anthropic License
