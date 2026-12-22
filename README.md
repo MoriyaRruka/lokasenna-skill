@@ -33,4 +33,4 @@
 
 ## License
 
-MIT License
+MIT-NA License / MIT No Anthropic License
